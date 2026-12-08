@@ -407,6 +407,33 @@ export const projects: Project[] = [
     learnings: ["Rig pensado para o jogo, não só para a arte"],
     results: "Repositório de estudos criado em outubro de 2026, em evolução.",
   },
+  {
+    slug: "obra-cote-aqui",
+    index: "16",
+    title: "Obra Cote Aqui",
+    shortTitle: "Obra Cote Aqui",
+    statement: "Comparar material de construção sem rodar a cidade inteira.",
+    summary:
+      "Plataforma para encontrar lojas e comparar materiais de construção, elétrica, hidráulica, acabamentos e ferramentas, com ambientes de demonstração e piloto.",
+    status: "building",
+    statusLabel: "Piloto em consolidação",
+    year: "2026 · Plataforma",
+    href: "https://obra-cote-aqui-demo.netlify.app",
+    stack: ["TypeScript", "Web", "Banco de dados", "Netlify"],
+    features: [
+      "Busca e comparação de materiais",
+      "Cadastro e aprovação de lojas",
+      "Ambientes de demonstração e piloto separados",
+    ],
+    architecture: ["Lojas", "Catálogo", "Comparação", "Cliente"],
+    problem:
+      "Quem constrói perde tempo ligando e rodando de loja em loja para comparar preço de material.",
+    solution:
+      "Uma plataforma que centraliza lojas e produtos para comparar materiais de construção, elétrica, hidráulica, acabamentos e ferramentas num lugar só.",
+    challenges: ["Cadastro confiável de lojas", "Dados de produto comparáveis entre lojas"],
+    learnings: ["Ambiente de demonstração separado do piloto evita misturar exemplo com dado real"],
+    results: "Demonstração publicada e piloto em consolidação, com banco próprio e aprovação de lojas.",
+  },
 ];
 
 export function getProject(slug: string) {
