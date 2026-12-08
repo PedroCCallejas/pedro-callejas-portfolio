@@ -43,7 +43,7 @@ docs/           decisões de arquitetura visual e técnica
 
 Os projetos são definidos em `src/data/projects.ts`. Cada item gera uma página em `/work/[slug]` com visão geral, problema, solução, arquitetura, demonstração, desafios, aprendizados e resultados.
 
-A seleção atual reúne quinze projetos: Agente de E-mail com IA, Agente de Controle de Projetos, Professô FC, It’s Me Pratas (operação encerrada em 2026), Sistema Veterinário, Mapa Espírita, Saldo Financeiro, Calherath TD, Ponto Cego do Universo, Conforto & Cuidado, Sistema Multiagente Pessoal, Calherath Battle Racing, Ribeirão em Dia, Plataformas Comerciais sob Demanda (estudo genérico, sob confidencialidade) e Rig & Animação para Jogos.
+A seleção atual reúne dezesseis projetos: Agente de E-mail com IA, Agente de Controle de Projetos, Professô FC, It’s Me Pratas (operação encerrada em 2026), Sistema Veterinário, Mapa Espírita, Saldo Financeiro, Calherath TD, Ponto Cego do Universo, Conforto & Cuidado, Sistema Multiagente Pessoal, Calherath Battle Racing, Ribeirão em Dia, Plataformas Comerciais sob Demanda (estudo genérico, sob confidencialidade) Rig & Animação para Jogos e Obra Cote Aqui.
 
 O agente de e-mail possui MVP validado localmente com 103 testes. O agente de controle de projetos e o Calherath TD permanecem marcados como trabalhos em desenvolvimento.
 
