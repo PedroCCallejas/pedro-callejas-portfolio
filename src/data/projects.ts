@@ -92,9 +92,8 @@ export const projects: Project[] = [
     summary:
       "E-commerce responsivo com catálogo, checkout, pagamento, frete, pedidos, estoque, administração e estrutura técnica para SEO.",
     status: "production",
-    statusLabel: "Publicado",
-    year: "Produto em evolução",
-    href: "https://homologacao.itsmepratas.com.br/",
+    statusLabel: "Operação encerrada",
+    year: "2024–2026 · Descontinuado",
     stack: ["Next.js", "React", "TypeScript", "Sanity", "Mercado Pago", "Melhor Envio", "Vercel"],
     features: ["Catálogo e estoque", "Checkout e pedidos", "Pagamento e frete", "Administração e SEO"],
     architecture: ["Loja", "Next.js", "APIs de comércio", "Sanity", "Operação"],
@@ -104,7 +103,7 @@ export const projects: Project[] = [
       "A experiência conecta catálogo e conteúdo a integrações de comércio, preservando responsividade, clareza do checkout e operação administrativa.",
     challenges: ["Integrações externas", "Estados do checkout", "Consistência entre catálogo e operação"],
     learnings: ["Arquitetura orientada à jornada", "SEO técnico", "Tratamento de estados transacionais"],
-    results: "E-commerce publicado em ambiente web. Métricas comerciais não foram disponibilizadas e não são inferidas neste estudo.",
+    results: "A loja operou como e-commerce completo; o site foi descontinuado em 2026. O estudo permanece como referência da arquitetura de jornada, catálogo e checkout construída.",
   },
   {
     slug: "sistema-veterinario",
@@ -244,6 +243,169 @@ export const projects: Project[] = [
     learnings: ["Automação com decisão humana", "Fluxos observáveis", "Pipeline audiovisual estruturado"],
     results:
       "Pesquisa, voz local, renderização, validações e organização editorial possuem implementações locais. Upload e publicação permanecem manuais e bloqueados por padrão.",
+  },
+  {
+    slug: "conforto-e-cuidado",
+    index: "10",
+    title: "Conforto & Cuidado",
+    shortTitle: "Conforto & Cuidado",
+    statement: "Conteúdo de casa com o link conferido antes de publicar.",
+    summary:
+      "Blog e central editorial de cama, banho e aromas monetizados com links de afiliado, com sistema de geração de conteúdo e travas de conferência antes do agendamento.",
+    status: "building",
+    statusLabel: "Em construção",
+    year: "2026 · confortoecuidado.com.br",
+    href: "https://confortoecuidado.com.br",
+    stack: ["JavaScript", "Automação editorial", "SEO/GEO", "Links de afiliado"],
+    features: [
+      "Blog de cama, banho e aromas",
+      "Geração automática de conteúdo",
+      "Plano de postagem agendada",
+      "Conferência de link antes de publicar",
+    ],
+    architecture: ["Produtos", "Conteúdo", "Revisão", "Publicação", "Medição"],
+    problem:
+      "Conteúdo de afiliado sem conferência de destino, preço e estoque gera clique perdido e quebra de confiança.",
+    solution:
+      "A central editorial organiza a produção e bloqueia o agendamento quando a conferência do link não está registrada: sem conferência, o post fica em rascunho.",
+    challenges: ["Conferência de links em marketplaces", "Indexação e SEO do site", "Escala sem perder qualidade"],
+    learnings: ["Afiliado exige verificação, não só publicação", "Conteúdo sistemático com travas de qualidade", "SEO/GEO como canal de aquisição"],
+    results:
+      "Site publicado e repositório privado criado em dezembro de 2026 com o Blog 4.0 importado e estrutura de automação, scripts e testes. O sistema de conteúdo está em finalização.",
+  },
+  {
+    slug: "personal-ai-agent-system",
+    index: "11",
+    title: "Sistema Multiagente Pessoal",
+    shortTitle: "Multiagente de IA",
+    statement: "Vários agentes, um painel só — sem framework de agente.",
+    summary:
+      "Sistema multiagente de IA pessoal com backend próprio e dashboard em Next.js, construído sem frameworks prontos de agentes.",
+    status: "building",
+    statusLabel: "Em construção",
+    year: "2026 · Projeto pessoal",
+    stack: ["Next.js", "Backend próprio", "IA multiagente", "Dashboard"],
+    features: [
+      "Backend próprio de agentes",
+      "Dashboard de acompanhamento",
+      "Orquestração sem framework de agente",
+      "Visão central do sistema pessoal",
+    ],
+    architecture: ["Fontes", "Agentes", "Backend", "Dashboard"],
+    problem:
+      "Assistentes e automações pessoais fragmentados escondem estado, custo e o que cada agente fez.",
+    solution:
+      "Um backend próprio coordena agentes especializados e um dashboard mostra estado e ações em um só lugar.",
+    challenges: ["Orquestrar agentes sem framework pronto", "Visibilidade das ações", "Custo e confiabilidade"],
+    learnings: ["Construir a base antes de adotar frameworks", "Observabilidade desde o primeiro agente"],
+    results: "Backend e dashboard em desenvolvimento no repositório privado do projeto.",
+  },
+  {
+    slug: "minicarracing",
+    index: "12",
+    title: "Calherath Battle Racing",
+    shortTitle: "Battle Racing",
+    statement: "Corrida de batalha no universo Calherath, do protótipo à versão jogável.",
+    summary:
+      "Jogo de corrida com combate no universo Calherath: versão web e versão em Godot, com assets e builds gerados para aprovação.",
+    status: "building",
+    statusLabel: "Em desenvolvimento",
+    year: "2026 · Projeto autoral",
+    stack: ["TypeScript", "Godot", "Web", "Design de jogos"],
+    features: [
+      "Modo web jogável",
+      "Versão em Godot em paralelo",
+      "Assets e builds para aprovação",
+      "Universo compartilhado com Calherath TD",
+    ],
+    architecture: ["Gameplay", "Web", "Godot", "Builds"],
+    problem:
+      "Um jogo autoral precisa de protótipos jogáveis cedo para validar a diversão antes de investir em conteúdo final.",
+    solution:
+      "Web e Godot avançam em paralelo com builds para aprovação, separando experimentação rápida de produção mais elaborada.",
+    challenges: ["Equilíbrio entre corrida e combate", "Duas plataformas sem duplicar trabalho", "Feedback visual de impacto"],
+    learnings: ["Protótipo jogável antes de arte final", "Builds frequentes para validação"],
+    results: "Protótipos web e Godot em evolução, com builds gerados para validação.",
+  },
+  {
+    slug: "ribeirao-em-dia",
+    index: "13",
+    title: "Ribeirão em Dia",
+    shortTitle: "Ribeirão em Dia",
+    statement: "Participação cidadã: app para a população, painel para o gabinete.",
+    summary:
+      "Demonstração em Flutter de participação cidadã para Ribeirão Branco, com aplicativo mobile e painel do gabinete.",
+    status: "building",
+    statusLabel: "Demonstração",
+    year: "2026 · Demo",
+    stack: ["Flutter", "Dart", "Mobile", "Painel"],
+    features: [
+      "Aplicativo mobile do cidadão",
+      "Painel do gabinete",
+      "Fluxo de demandas e acompanhamento",
+    ],
+    architecture: ["Mobile", "Painel", "Dados"],
+    problem:
+      "O morador não tem um canal simples para registrar demandas e acompanhar o retorno do poder público.",
+    solution:
+      "Uma demonstração funcional com app e painel mostra os dois lados do fluxo: quem pede e quem responde.",
+    challenges: ["Linguagem simples para o cidadão", "Visão útil para o gabinete", "Escopo de demonstração enxuto"],
+    learnings: ["Produto público exige clareza acima de tudo", "Mobile e painel pensados juntos"],
+    results: "Demonstração criada em outubro de 2026, com aplicativo e painel.",
+  },
+  {
+    slug: "plataformas-comerciais-sob-demanda",
+    index: "14",
+    title: "Plataformas Comerciais sob Demanda",
+    shortTitle: "Plataformas sob Demanda",
+    statement: "CRM e SDR sobre bases reutilizáveis — detalhes sob confidencialidade.",
+    summary:
+      "Bases comerciais construídas a partir de templates SaaS para projetos de organização: CRM plug-and-play e plataforma SDR com mensageria e assistente de IA. Nomes, clientes e detalhes são omitidos de propósito.",
+    status: "production",
+    statusLabel: "Sob confidencialidade",
+    year: "2026 · Organização",
+    stack: ["TypeScript", "React", "SaaS", "Mensageria", "IA aplicada"],
+    features: [
+      "Base SaaS com autenticação, papéis e segurança",
+      "Pipeline comercial com mensageria",
+      "Assistente de IA no fluxo de vendas",
+      "Evolução sob demanda por projeto",
+    ],
+    architecture: ["Base reutilizável", "CRM/SDR", "Mensageria", "IA"],
+    problem:
+      "Cada projeto comercial começava do zero, repetindo autenticação, papéis, pipeline e integrações.",
+    solution:
+      "Templates reutilizáveis aceleram a base e o trabalho concentra no que é específico de cada operação.",
+    challenges: ["Adaptar a base sem misturar contextos", "Confidencialidade de clientes e regras de negócio"],
+    learnings: ["Template como acelerador, não como produto final", "Separar base reutilizável de regra de negócio"],
+    results:
+      "Bases utilizadas em projetos da organização. Este estudo mostra o método — nomes e detalhes ficam de fora por confidencialidade.",
+  },
+  {
+    slug: "rig-animacao-jogos",
+    index: "15",
+    title: "Rig & Animação para Jogos",
+    shortTitle: "Rig & Animação",
+    statement: "Personagem que se move bem começa no rig.",
+    summary:
+      "Skill e estudos de rig, animação e otimização para jogos, com validação prática e evolução compartilhada.",
+    status: "building",
+    statusLabel: "Em estudo ativo",
+    year: "2026 · Estudos",
+    stack: ["Python", "Animação", "Otimização", "Design de jogos"],
+    features: [
+      "Estudos de rig e animação",
+      "Otimização para uso em jogos",
+      "Validação com protótipos",
+    ],
+    architecture: ["Personagem", "Rig", "Animação", "Otimização"],
+    problem:
+      "Animação fraca quebra a sensação de jogo mesmo com arte e código bons.",
+    solution:
+      "Estudo sistemático de rig e otimização para personagens se moverem com fluidez e custo baixo em runtime.",
+    challenges: ["Qualidade visual versus custo de runtime", "Pipeline de ferramentas de animação"],
+    learnings: ["Rig pensado para o jogo, não só para a arte"],
+    results: "Repositório de estudos criado em outubro de 2026, em evolução.",
   },
 ];
 
