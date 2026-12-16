@@ -11,6 +11,7 @@ export type Project = {
   statusLabel: string;
   year: string;
   href?: string;
+  image?: { src: string; alt: string };
   stack: string[];
   features: string[];
   architecture: string[];
