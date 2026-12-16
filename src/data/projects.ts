@@ -57,6 +57,7 @@ export const projects: Project[] = [
   },
   {
     slug: "professo-fc",
+    image: { src: "/projetos/professor-fc.svg", alt: "Ilustração genérica de campo de futebol e painéis de estatística, sem dados reais" },
     index: "03",
     title: "Professô FC",
     shortTitle: "Professô FC",
@@ -85,6 +86,7 @@ export const projects: Project[] = [
   },
   {
     slug: "its-me-pratas",
+    image: { src: "/projetos/its-me-pratas.svg", alt: "Ilustração genérica de vitrine de joias de prata, sem marca ou preços" },
     index: "04",
     title: "It’s Me Pratas",
     shortTitle: "It’s Me Pratas",
@@ -107,6 +109,7 @@ export const projects: Project[] = [
   },
   {
     slug: "sistema-veterinario",
+    image: { src: "/projetos/sistema-veterinario.svg", alt: "Ilustração genérica de atendimento veterinário e agenda, sem dados de clínica ou tutores" },
     index: "05",
     title: "Sistema Veterinário",
     shortTitle: "Sistema Veterinário",
@@ -135,6 +138,7 @@ export const projects: Project[] = [
   },
   {
     slug: "mapa-espirita",
+    image: { src: "/projetos/mapa-espirita.svg", alt: "Ilustração genérica de mapa com pinos de localização, sem endereços reais" },
     index: "06",
     title: "Mapa Espírita",
     shortTitle: "Mapa Espírita",
@@ -163,6 +167,7 @@ export const projects: Project[] = [
   },
   {
     slug: "saldo-financeiro",
+    image: { src: "/projetos/saldo-financeiro.svg", alt: "Ilustração genérica de painel financeiro, sem valores ou dados de conta" },
     index: "07",
     title: "Saldo Financeiro",
     shortTitle: "Saldo Financeiro",
@@ -355,6 +360,7 @@ export const projects: Project[] = [
   },
   {
     slug: "plataformas-comerciais-sob-demanda",
+    image: { src: "/projetos/plataformas-comerciais.svg", alt: "Ilustração abstrata de módulos de plataforma comercial, sem identificar cliente ou empresa" },
     index: "14",
     title: "Plataformas Comerciais sob Demanda",
     shortTitle: "Plataformas sob Demanda",
