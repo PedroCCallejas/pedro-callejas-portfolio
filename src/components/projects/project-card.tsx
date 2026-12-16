@@ -16,10 +16,17 @@ export function ProjectCard({
 
   return (
     <article className={compact ? "project-card project-card--compact" : "project-card"}>
-      <div className="project-card__visual" aria-hidden="true">
-        <span>{compact ? "print —" : "print do produto —"}</span>
-        <strong>{project.shortTitle}</strong>
-      </div>
+      {project.image ? (
+        <div className="project-card__visual project-card__visual--image">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={project.image.src} alt={project.image.alt} loading="lazy" />
+        </div>
+      ) : (
+        <div className="project-card__visual" aria-hidden="true">
+          <span>{compact ? "print —" : "print do produto —"}</span>
+          <strong>{project.shortTitle}</strong>
+        </div>
+      )}
 
       <div className="project-card__content">
         <div className="project-card__meta">
